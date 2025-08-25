@@ -1,24 +1,21 @@
-This is free and unencumbered software released into the public domain.
+麻省理工学院许可协议
 
-Anyone is free to copy, modify, publish, use, compile, sell, or
-distribute this software, either in source code form or as a compiled
-binary, for any purpose, commercial or non-commercial, and by any
-means.
+版权所有 (c) 2025 yingchun01
 
-In jurisdictions that recognize copyright laws, the author or authors
-of this software dedicate any and all copyright interest in the
-software to the public domain. We make this dedication for the benefit
-of the public at large and to the detriment of our heirs and
-successors. We intend this dedication to be an overt act of
-relinquishment in perpetuity of all present and future rights to this
-software under copyright law.
+版权所有者在此明确授予任何个人免费复制的权利。
+此软件及相关的文档文件（以下简称“软件”），进行处理
+在软件中不加限制，包括但不限于权利
+使用、复制、修改、合并、发布、分发、再许可和/或出售
+软件的副本，并允许将软件副本交付给收到软件的人。
+并遵守以下条件：
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR
-OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
-ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
-OTHER DEALINGS IN THE SOFTWARE.
+上述版权声明和本许可通知应包含在所有
+复制或大量部分的软件。
 
-For more information, please refer to <https://unlicense.org>
+软件按“原样”提供，不提供任何种类的保证，无论是明确的还是
+默示保证，包括但不限于适销性保证，
+适于特定用途且不侵犯他人权利。在任何情况下，
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
